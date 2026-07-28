@@ -26,22 +26,22 @@ const SOP_CATEGORIES = [
 
   /* ----------------------------------------------------------------------- */
   {
-    category: "SOP TEST",
+    category: "US Product Compliance SOP",
     icon: "🚀",
     sops: [
       {
-        title: "SOP TETSING",
+        title: "Compliance Testing & Certification",
         link: "https://docs.google.com/document/d/16wZQJz78rgY4hmm7uoI9CkF7sUhOCbYOSGSxuppB4Tk/edit?usp=sharing",
-        desc: "TEST",
+        desc: "Complete Compliance SOP",
         icon: "✅",
-        tags: "SOPS TEST"
+        tags: "Compliance"
       },
       {
-        title: "Amazon Account Access Request",
-        link: "https://docs.google.com/document/d/16wZQJz78rgY4hmm7uoI9CkF7sUhOCbYOSGSxuppB4Tk/edit?usp=sharing",
-        desc: "How to request and confirm Seller/Vendor Central access.",
+        title: "75 Character Title Prompt",
+        link: "https://docs.google.com/document/d/1INqPwnJqNZIXWdI1_TZb3oKXxuIYC9jYfBG98EW3ZAo/edit?usp=sharing",
+        desc: "How to Draft 75-character titles.",
         icon: "🔑",
-        tags: "seller central vendor central permissions"
+        tags: "listing copy optimmization"
       }
     ]
   },
