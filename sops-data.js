@@ -52,11 +52,11 @@ const SOP_CATEGORIES = [
     icon: "📈",
     sops: [
       {
-        title: "Sponsored Products Campaign Build",
-        link: "https://docs.google.com/document/d/REPLACE_WITH_YOUR_DOC_ID/edit",
-        desc: "Standard structure for launching SP campaigns.",
+        title: "Orbit - Dr.PPC Audit Prompts",
+        link: "https://docs.google.com/document/d/1iSPwjPjpMqeT6V58Ynvm4R8rVOPQ7M50ffHrJv_tPdU/edit?usp=sharing",
+        desc: "Prompts to run a successful PPC audit using Dr.PPC on Orbit",
         icon: "🎯",
-        tags: "sp ads keywords bids acos"
+        tags: "Dr.PPC"
       },
       {
         title: "Weekly Bid Optimization SOP",
